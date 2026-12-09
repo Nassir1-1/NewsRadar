@@ -1,0 +1,4 @@
+1_copy_into_app_src_main  -> copy its 3 items (java, res, AndroidManifest.xml) into
+                             <your project>\app\src\main\   and choose "Replace".
+3_add_to_build_gradle.txt -> lines to add in app/build.gradle.kts
+2_backend                 -> the Python server (run it in a terminal, see the chat steps)

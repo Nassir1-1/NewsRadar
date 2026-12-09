@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#000000</color>
+    <color name="surface">#16181C</color>
+    <color name="divider">#2F3336</color>
+    <color name="text_primary">#E7E9EA</color>
+    <color name="text_secondary">#71767B</color>
+    <color name="accent">#1D9BF0</color>
+
+    <!-- one color per alert level -->
+    <color name="level_none">#536471</color>
+    <color name="level_watch">#FFD400</color>
+    <color name="level_high">#FF7A00</color>
+    <color name="level_critical">#F4212E</color>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- feed -->
+    <string name="empty_feed">لا توجد أخبار مهمة الآن.</string>
+    <string name="error_network">تعذّر تحميل الأخبار. تأكد من تشغيل الخادم ومن صحة العنوان في الإعدادات.</string>
+    <string name="chip_all">الكل</string>
+
+    <!-- topics -->
+    <string name="topic_politics">السياسة</string>
+    <string name="topic_economy">الاقتصاد</string>
+    <string name="topic_energy">الطاقة</string>
+    <string name="topic_technology">التكنولوجيا</string>
+    <string name="topic_business">الأعمال</string>
+    <string name="topic_crypto">العملات الرقمية</string>
+    <string name="topic_science">العلوم</string>
+    <string name="topic_health">الصحة</string>
+    <string name="topic_sports">الرياضة</string>
+    <string name="topic_entertainment">الترفيه</string>
+    <string name="topic_world">العالم</string>
+
+    <!-- alert levels and score -->
+    <string name="level_watch">متابعة</string>
+    <string name="level_high">مهم جداً</string>
+    <string name="level_critical">حرج</string>
+    <string name="badge_plain">%1$d/15</string>
+    <string name="badge_level">%1$d/15 · %2$s</string>
+    <string name="notif_title">%1$s · %2$d/15</string>
+
+    <!-- markets -->
+    <string name="market_oil">النفط</string>
+    <string name="market_gold">الذهب</string>
+    <string name="market_stocks">الأسهم</string>
+    <string name="market_currencies">العملات</string>
+    <string name="market_crypto">العملات الرقمية</string>
+
+    <!-- time -->
+    <string name="time_now">الآن</string>
+    <string name="time_min">منذ %1$d د</string>
+    <string name="time_hours">منذ %1$d س</string>
+    <string name="time_days">منذ %1$d ي</string>
+
+    <!-- detail: the back arrow points right in right-to-left languages -->
+    <string name="back_arrow">→</string>
+    <string name="open_source">فتح المصدر ↗</string>
+    <string name="btn_search_more">🔎  ابحث أكثر عن الخبر</string>
+    <string name="btn_world_impact">🌍  ماذا حدث في العالم بسببه</string>
+    <string name="sources_title">المصادر</string>
+    <string name="error_explain">تعذّر الحصول على الإجابة. حاول مرة أخرى.</string>
+    <string name="error_open_link">لا يوجد تطبيق لفتح هذا الرابط.</string>
+
+    <!-- notification channels -->
+    <string name="channel_watch">متابعة (10–11)</string>
+    <string name="channel_watch_desc">أخبار مهمة، إشعار هادئ</string>
+    <string name="channel_high">مهم جداً (12–13)</string>
+    <string name="channel_high_desc">أخبار مهمة جداً، مع صوت</string>
+    <string name="channel_critical">حرج (14–15)</string>
+    <string name="channel_critical_desc">أخبار حرجة قد تهزّ الأسواق، مع صوت واهتزاز</string>
+
+    <!-- settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_country">البلد</string>
+    <string name="settings_topics">المواضيع</string>
+    <string name="settings_topics_hint">السياسة مضمّنة دائماً.</string>
+    <string name="settings_server">عنوان الخادم</string>
+    <string name="settings_server_hint">المحاكي: http://10.0.2.2:8000 · الهاتف الحقيقي: عنوان IP الخاص بحاسوبك، مثل http://192.168.1.20:8000</string>
+    <string name="settings_save">حفظ</string>
+    <string name="error_url">عنوان غير صالح.</string>
+</resources>

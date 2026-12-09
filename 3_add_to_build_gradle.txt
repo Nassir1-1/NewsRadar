@@ -1,0 +1,13 @@
+Open app/build.gradle.kts (the one INSIDE the app folder) and add these lines
+inside the  dependencies { ... }  block, then click "Sync Now":
+
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
+    implementation("androidx.work:work-runtime:2.9.1")
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+
+If Android Studio later complains about "Theme.Material3" or "material", also add:
+
+    implementation("com.google.android.material:material:1.12.0")
